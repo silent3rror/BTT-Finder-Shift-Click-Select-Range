@@ -12,7 +12,7 @@ It follows the order Finder shows on screen, so it works with any **Sort By** se
 ## Install
 
 ```bash
-git clone https://github.com/OWNER/finder-shift-click-range.git
+git clone https://github.com/silent3rror/finder-shift-click-range.git
 cd finder-shift-click-range
 ./install.sh
 ```
