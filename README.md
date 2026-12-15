@@ -1,4 +1,4 @@
-# Finder Shift-Click Range
+# Better Touch Tool Finder Shift-Click to Select Range
 
 Shift-click range selection for **Finder's Icon view** on macOS.
 
@@ -12,8 +12,8 @@ It follows the order Finder shows on screen, so it works with any **Sort By** se
 ## Install
 
 ```bash
-git clone https://github.com/silent3rror/finder-shift-click-range.git
-cd finder-shift-click-range
+git clone https://github.com/silent3rror/BTT-Finder-Shift-Click-Select-Range.git
+cd BTT-Finder-Shift-Click-Select-Range
 ./install.sh
 ```
 
