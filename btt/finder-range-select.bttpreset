@@ -1,0 +1,37 @@
+{
+ "BTTPresetName": "Finder Range Select",
+ "BTTPresetUUID": "A0F40CA0-73EA-48DC-A0A8-AFB5EAA2A3BD",
+ "BTTPresetContent": [
+  {
+   "BTTAppBundleIdentifier": "com.apple.finder",
+   "BTTAppName": "Finder",
+   "BTTAppAutoInvertIcon": 1,
+   "BTTTriggers": [
+    {
+     "BTTTriggerClass": "BTTTriggerTypeNormalMouse",
+     "BTTTriggerType": 1000,
+     "BTTTriggerTypeDescription": "Finder Icon view range select",
+     "BTTGestureNotes": "Finder Icon view range select",
+     "BTTRequiredModifierKeys": 131072,
+     "BTTTriggerOnDown": 1,
+     "BTTEnabled": 1,
+     "BTTEnabled2": 1,
+     "BTTUUID": "DACD6A65-2AC3-4F94-8DC9-0892AD9D8A88",
+     "BTTOrder": 0,
+     "BTTActionsToExecute": [
+      {
+       "BTTPredefinedActionType": 206,
+       "BTTOrder": 0,
+       "BTTIsPureAction": true,
+       "BTTEnabled": 1,
+       "BTTEnabled2": 1,
+       "BTTUUID": "C4099D8C-D72D-4E60-B83A-FBCDA5208616",
+       "BTTShellTaskActionScript": "\"$HOME/Library/Scripts/finder-range-select\" || /usr/bin/osascript -e 'tell application \"BetterTouchTool\" to trigger_action \"{\\\"BTTPredefinedActionType\\\":89}\"'",
+       "BTTShellTaskActionConfig": "/bin/bash:::-c:::-:::"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
